@@ -10,6 +10,8 @@ Research in progress.
 ## Block Manipulation
 Most indestructible and special blocks (including Bedrock) can be removed or placed.
 
+Tools: [Eye of Rubiss](https://github.com/playinful/DQB2_WorldEdit), [Chunk Editor Plus](https://github.com/Sapphire645/DQB2ChunkEditorPlus), [Blocktavius](https://github.com/default-kramer/blocktavius)
+
 # Signs and Text
 ## Dynamic Text
 For example, `pname` can be used to print the Builder's name (also works on other Builders visiting your island). And `iicon` can be used to display the icon for a given item.
