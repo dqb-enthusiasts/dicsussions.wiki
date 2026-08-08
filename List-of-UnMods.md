@@ -41,6 +41,9 @@ Tools: [Eye of Rubiss](https://github.com/playinful/DQB2_WorldEdit) (TODO confir
 Normally a prop occupies at least one voxel, preventing another block from being placed there.
 But it is possible to remove some or all of these entries while keeping the prop, allowing another block to cohabit the same space at the same time.
 
+## Impossible Rooms
+By changing the "shell" of a prop, you can make props count as walls (and thus form rooms) which otherwise would not. And the reverse is true -- you can make (for example) Wooden Fencing not form a room.
+
 # Minimap
 ## Unused Tiles and Overlays
 For example, BaseTileID=21 and OverlayId=2 are supported.
