@@ -15,6 +15,8 @@ Most indestructible and special blocks (including Bedrock) can be removed or pla
 * `pname` can be used to print the Builder's name (also works on other Builders visiting your island)
 * `iicon` can be used to display the icon for a given item
 
+<img width="640" height="360" alt="20260808112945_1" src="https://github.com/user-attachments/assets/bf5498b8-2741-4665-8a4d-d98f0557400c" />
+
 Tools: [DQB2IslandEditor](https://github.com/Sapphire645/DQB2IslandEditor)
 
 ## Breaking Text Length Limits
@@ -25,6 +27,8 @@ Tools: [DQB2IslandEditor](https://github.com/Sapphire645/DQB2IslandEditor)
 # Items
 ## Unobtainable Items
 Unobtainable items can be placed directly into your inventory.
+
+<img width="640" height="360" alt="20260808113247_1" src="https://github.com/user-attachments/assets/b8d76679-5cd2-4a4a-a7a1-ecbd9d5a8721" />
 
 Tools: [CMNDAT](https://github.com/turtle-insect/DQB2)
 
