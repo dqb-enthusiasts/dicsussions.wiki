@@ -35,7 +35,9 @@ Tools: [CMNDAT](https://github.com/turtle-insect/DQB2)
 ## Particle Effects
 You can add particle effects to certain props.
 
-Tools: [Eye of Rubiss](https://github.com/playinful/DQB2_WorldEdit) (TODO confirm this)
+<img width="640" height="360" alt="20260808120639_1" src="https://github.com/user-attachments/assets/b33863fe-eb20-4ecc-847f-8ac80e668a9a" />
+
+Tools: [Eye of Rubiss](https://github.com/playinful/DQB2_WorldEdit)
 
 ## Phantom Props
 Normally a prop occupies at least one voxel, preventing another block from being placed there.
