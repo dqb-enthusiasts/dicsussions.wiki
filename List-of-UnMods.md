@@ -12,8 +12,7 @@ Most indestructible and special blocks (including Bedrock) can be removed or pla
 
 # Signs and Text
 ## Dynamic Text
-* `pname` can be used to print the Builder's name (also works on other Builders visiting your island)
-* `iicon` can be used to display the icon for a given item
+For example, `pname` can be used to print the Builder's name (also works on other Builders visiting your island). And `iicon` can be used to display the icon for a given item.
 
 <img width="640" height="360" alt="20260808112945_1" src="https://github.com/user-attachments/assets/bf5498b8-2741-4665-8a4d-d98f0557400c" />
 
@@ -45,6 +44,8 @@ But it is possible to remove some or all of these entries while keeping the prop
 # Minimap
 ## Unused Tiles and Overlays
 For example, BaseTileID=21 and OverlayId=2 are supported.
+
+<img width="547" height="399" alt="20260808114131_1" src="https://github.com/user-attachments/assets/5a6e7c39-640e-49da-a6fe-5793322a72d8" />
 
 Tools: [DQB2MapEditor](https://github.com/default-kramer/DQB2MapEditor)
 
