@@ -46,6 +46,10 @@ But it is possible to remove some or all of these entries while keeping the prop
 ## Impossible Rooms
 By changing the "shell" of a prop, you can make props count as walls (and thus form rooms) which otherwise would not. And the reverse is true -- you can make (for example) Wooden Fencing not form a room.
 
+<img width="640" height="360" alt="20260808121602_1" src="https://github.com/user-attachments/assets/cda8ed68-d4f3-4065-b39d-7dfec368e435" />
+
+Tools: [Eye of Rubiss](https://github.com/playinful/DQB2_WorldEdit)
+
 # Minimap
 ## Unused Tiles and Overlays
 For example, BaseTileID=21 and OverlayId=2 are supported.
