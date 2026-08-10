@@ -77,7 +77,11 @@ You can change the jobs of certain NPCs. Here is the King of Moonbrooke as a Far
 Tools: [DQB2NPCViewer](https://github.com/Sapphire645/DQB2NPCViewer)
 
 ## NPC Appearance Editing
-TODO
+You can modify the appearance of NPCs in ways that the game would not allow. Here is Malroth with a different hair style:
+
+<img width="640" height="360" alt="20260810183223_1" src="https://github.com/user-attachments/assets/d51c9342-62bf-4dee-95ef-41a4bed24117" />
+
+Tools: [DQB2NPCViewer](https://github.com/Sapphire645/DQB2NPCViewer)
 
 ## NPC Island Assignment
 TODO
