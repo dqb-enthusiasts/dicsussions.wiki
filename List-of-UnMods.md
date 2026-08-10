@@ -67,3 +67,17 @@ Tools: [DQB2MapEditor](https://github.com/default-kramer/DQB2MapEditor)
 
 ## Minimap Effective Area
 By modifying the biome grid, you can change where the minimap will or won't update in-game. Further research is needed.
+
+# NPCs
+## NPC Job Switching
+You can change the jobs of certain NPCs. Here is the King of Moonbrooke as a Farmer:
+
+<img width="640" height="360" alt="20260810180423_1" src="https://github.com/user-attachments/assets/2127075c-feab-4dd4-8922-b85ff413b28f" />
+
+Tools: [DQB2NPCViewer](https://github.com/Sapphire645/DQB2NPCViewer)
+
+## NPC Appearance Editing
+TODO
+
+## NPC Island Assignment
+TODO
