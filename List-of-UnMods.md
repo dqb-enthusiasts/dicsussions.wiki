@@ -52,6 +52,13 @@ By changing the "shell" of a prop, you can make props count as walls (and thus f
 
 Tools: [Eye of Rubiss](https://github.com/playinful/DQB2_WorldEdit)
 
+## Collision
+You can turn collision on or off for certain props.
+
+<img width="640" height="360" alt="20260902211120_1" src="https://github.com/user-attachments/assets/92e9e3e8-3e89-4958-8b8c-d9c4fddd35e9" />
+
+Tools: [Eye of Rubiss](https://github.com/playinful/DQB2_WorldEdit)
+
 # Minimap
 ## Unused Tiles and Overlays
 For example, BaseTileID=21 and OverlayId=2 are supported.
