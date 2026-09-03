@@ -99,3 +99,4 @@ TODO
   * you can have virtually infinite picture frames (though you can still only have 10 unique pictures)
   * another thing you can do is set the Sea Level to 0 by changing the Buildertopia Type to an unused value
   * oh also you can set the weather to a usually unattainable state
+  * I just remembered you can turn any prop into a signpost or chest
