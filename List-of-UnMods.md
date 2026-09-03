@@ -85,3 +85,17 @@ Tools: [DQB2NPCViewer](https://github.com/Sapphire645/DQB2NPCViewer)
 
 ## NPC Island Assignment
 TODO
+
+# TODO
+* Sapphire
+  * Skelkatraz travel (if Brownbeard lets you sail back from Skelkatraz, I forgot if he lets you)
+* Playinful
+  * i know how to manipulate the positions of warps on IoA/BT
+  * you can have shrunken versions of props (using EoR)
+  * there are numerous props that can't be obtained in any way but can only be placed using EoR
+  * there's a hacky workaround to make signposts of arbitrary length
+  * you can make instruments play songs that have no songbooks (use EoR)
+  * i kind of know how to make working treasure chests
+  * you can have virtually infinite picture frames (though you can still only have 10 unique pictures)
+  * another thing you can do is set the Sea Level to 0 by changing the Buildertopia Type to an unused value
+  * oh also you can set the weather to a usually unattainable state
